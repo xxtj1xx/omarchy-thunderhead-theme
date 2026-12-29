@@ -1,0 +1,33 @@
+mode = "dark"
+
+# Thunderhead: a supercell lit from inside over dark farmland. Lightning
+# violet for the accent, storm-core amber for warmth, true black for OLED.
+accent = "#a99be0"
+selection = "#1a1726"
+muted = "#4d4a58"
+
+background = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#0d0c12"
+
+foreground = "#cfcadb"
+dark_foreground = "#857f94"
+light_foreground = "#e0dce9"
+bright_foreground = "#f0edf5"
+
+red = "#c8615a"
+yellow = "#e0b070"
+orange = "#d98c55"
+green = "#8fa67c"
+cyan = "#7fa8b8"
+blue = "#8a92d6"
+magenta = "#b48ad0"
+brown = "#8a6a4e"
+
+bright_red = "#e08078"
+bright_yellow = "#f0c890"
+bright_green = "#abc29a"
+bright_cyan = "#9fc4d2"
+bright_blue = "#aab0ea"
+bright_magenta = "#cda8e4"
